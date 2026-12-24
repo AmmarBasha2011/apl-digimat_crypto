@@ -1,0 +1,20 @@
+{
+  "name": "digimat_crypto",
+  "package": "digimat.crypto",
+  "version": "1.0.0",
+  "title": "مكتبة digimat_crypto للغة APL",
+  "description": "مكتبة digimat_crypto للغة APL. كلمات عربية للغة APL تلف حزمة digimat.crypto.",
+  "entry": "digimat_crypto_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "digimat.crypto"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "digimat_crypto"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-digimat_crypto"
+}
